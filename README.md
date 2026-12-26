@@ -1,2 +1,5 @@
 # DiscordChatWithGPT
-This is a WIP Discord Bot that uses that uses OpenAI's GPT-3 API to send prompts to GPT-3 and server the response back to the user in the form of a discord message. The code will not work unless you use your own OpenAI key and your own Discord Bot Token. I used python for this.
+
+An early work-in-progress Python Discord bot (`testbot.py`) that forwards Discord prompts to the OpenAI GPT-3 API and returns responses in-channel. Requires your own OpenAI API key and Discord bot token.
+
+> Archived early project (2022).
